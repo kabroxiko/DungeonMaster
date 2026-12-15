@@ -1,0 +1,6 @@
+include:
+  - component: $CI_SERVER_FQDN/devops/components/build-pipeline/build@main
+    inputs:
+      docker-multistage: true
+      deployment-platforms: [docker]
+      deployment-prefix: 'vellaris'
